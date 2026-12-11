@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "softprops/action-gh-release",
-    "synced_tag": "v3.0.3",
-    "synced_commit": "efb35369e0ad2afab669f228072c1b0d510eae64",
+    "synced_tag": "v3.0.5",
+    "synced_commit": "88b783939ccdbabad21b9a37510aed7fad5f2e60",
     "archived": false
   },
   "build": {
